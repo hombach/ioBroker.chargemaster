@@ -130,6 +130,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 
 ### **WORK IN PROGRESS**
 
+- (HombachC) updated @iobroker/testing to 6.3.4
 - (HombachC) updated dependencies
 
 ### 0.16.2 (2026-11-08)

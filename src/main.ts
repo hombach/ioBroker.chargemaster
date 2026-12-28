@@ -100,6 +100,8 @@ class ChargeMaster extends utils.Adapter {
 
 		//#region *** Setup configured amount of charger control objects ***
 		for (let i = 0; i < this.config.wallBoxList.length; i++) {
+			// parent channel of the wallbox settings (ioBroker Admin health check: missingParents)
+			await this.projectUtils.checkAndSetChannel(`Settings.WB_${i}`, `Settings for wallbox ${i}`);
 			await this.projectUtils.checkAndSetValueBoolean(
 				`Settings.WB_${i}.ChargeNOW`,
 				false,

@@ -115,6 +115,7 @@ class ChargeMaster extends utils.Adapter {
             }
         }
         for (let i = 0; i < this.config.wallBoxList.length; i++) {
+            await this.projectUtils.checkAndSetChannel(`Settings.WB_${i}`, `Settings for wallbox ${i}`);
             await this.projectUtils.checkAndSetValueBoolean(`Settings.WB_${i}.ChargeNOW`, false, `ChargeNOW enabled for wallbox ${i}`, `switch.enable`, true, true);
             await this.projectUtils.checkAndSetValueBoolean(`Settings.WB_${i}.ChargeManager`, false, `Charge Manager for wallbox ${i} enabled`, `switch.enable`, true, true);
             await this.projectUtils.checkAndSetValueNumber(`Settings.WB_${i}.ChargeCurrent`, 6, `Set chargeNOW current output for wallbox ${i}`, `A`, `level.current`, true, true);

@@ -134,6 +134,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 - (HombachC) updated @iobroker/testing to 6.3.4
 - (HombachC) updated dependencies
 - (HombachC) run adapter tests on Ubuntu and Windows only (removed macOS from the GitHub Actions test matrix)
+- (HombachC) fix copyright year
 
 ### 0.16.2 (2026-11-08)
 

@@ -127,8 +127,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 0.16.3 (2026-12-30)
 
 - (HombachC) created missing parent channel `Settings.WB_<x>` for each configured wallbox (ioBroker Admin health check)
 - (HombachC) updated @iobroker/testing to 6.3.4
@@ -175,11 +174,6 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 - (HombachC) upgraded typescript to 6.x.x
 - (HombachC) updated projectUtils
 - (HombachC) updated dependencies
-
-### 0.15.0 (2026-05-09)
-
-- (copilot) BREAKING: adapter requires node.js >= 22 now
-- (HombachC) update dependencies
 
 ### Old Changes see [CHANGELOG OLD](CHANGELOG_OLD.md)
 

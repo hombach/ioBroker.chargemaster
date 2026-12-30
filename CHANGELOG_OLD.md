@@ -15,6 +15,11 @@
 Adapter to manage one or multiple EV-chargers (wallboxes) with use of PV-energy. Adapter currently handles with up to 3 EV wallboxes to manage charging available grid power with potential use of PV surplus energy.
 
 ## Changelog - OLD CHANGES
+## 0.15.0 (2026-05-09)
+
+- (copilot) BREAKING: adapter requires node.js >= 22 now
+- (HombachC) update dependencies
+
 ## 0.14.7 (2026-04-16)
 
 - (HombachC) min admin 7.6.20 as recommended (#762)

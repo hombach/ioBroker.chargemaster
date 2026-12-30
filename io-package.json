@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "chargemaster",
-    "version": "0.16.2",
+    "version": "0.16.3",
     "news": {
+      "0.16.3": {
+        "en": "created missing parent channel `Settings.WB_<x>` for each configured wallbox (ioBroker Admin health check)\nupdated @iobroker/testing to 6.3.4\nupdated @iobroker/adapter-core to 3.6.0\nupdated dependencies\nrun adapter tests on Ubuntu and Windows only (removed macOS from the GitHub Actions test matrix)\nfix copyright year",
+        "de": "Fehlender Elternkanal `Settings.wb_ <x>`für jede konfigurierte Wallbox (ioBroker Admin Health Check)\n@iobroker /test auf 6.3.4 aktualisiert\n@iobroker /adapter-core auf 3.6.0 aktualisiert\nNeue Abhängigkeiten\nAdaptertests nur auf Ubuntu und Windows ausführen (macOS aus GitHub Actions entfernt)\nCopyright-Jahr",
+        "ru": "создан недостающий родительский канал `Settings.wb_ <x>`для каждого настроенного настенного ящика (проверка работоспособности администратора IOBroker)\nобновлено @iobroker /testing до 6.3.4\nобновлено @iobroker /adapter-core до версии 3.6.0\nобновленные зависимости\nзапускайте тесты адаптеров только в Ubuntu и Windows (macOS удалена из тестовой матрицы GitHub Actions)\nисправить год авторского права",
+        "pt": "criou o canal pai ausente `settings.wb_ <x>`para cada wallbox configurada (ioBroker Admin health check)\natualizou @iobroker /testing para 6.3.4\natualizou @iobroker /adapter-core a 3.6.0\nnovas dependências\nteste de adaptador somente no Ubuntu e no Windows (removeu o macOS da matriz de GitHub Actions)\nfixar ano de copyright",
+        "nl": "heeft een ontbrekend ouderkanaal `Settings.wb_ <x>`aangemaakt voor elke geconfigureerde wallbox (IOBroker Admin health check)\n@iobroker /testing bijgewerkt naar 6.3.4\n@iobroker /adapter-core bijgewerkt naar 3.6.0\nbijgewerkte afhankelijkheden\nvoer adaptertests uit op Ubuntu en Windows (MacOS is verwijderd uit de GitHub Actions-testmatrix)\nStel het jaar van het auteursrecht vast",
+        "fr": "a créé le canal parent « Settings.wb_ <x>» manquant pour chaque wallbox configurée (bilan de santé d'IObroker Admin)\na mis à jour @iobroker /testing en 6.3.4\na mis à jour @iobroker /adapter-core en 3.6.0\ndépendances mises à jour\ntester des adaptateurs sur Ubuntu et Windows uniquement (macOS a été retiré de la matrice de tests GitHub Actions)\nfixer l'année du copyright",
+        "it": "creato il canale padre mancante `Settings.wb_ <x>`per ogni wallbox configurato (IOBroker Admin health check)\n@iobroker /testing aggiornato a 6.3.4\n@iobroker /adapter-core a 3.6.0\ndipendenze aggiornate\nesegue test adattatori solo su Ubuntu e Windows (macOS rimosso dalla matrice GitHub Actions)\ncopyright fix",
+        "es": "creó el canal principal `Settings.wb_ <x>`que faltaba para cada wallbox configurado (control de estado de IOBroker Admin)\nactualizó @iobroker /testing a 6.3.4\nactualizó @iobroker /adapter-core a 3.6.0\ndependencias actualizadas\nhacer pruebas de adaptadores solo en Ubuntu y Windows (quitó macOS de la matriz de pruebas de GitHub Actions)\nfijar año de copyright",
+        "pl": "utworzono brakujący kanał nadrzędny `Settings.wb_ <x>`dla każdego skonfigurowanego boxu ściennego (kontrola stanu administratora ioBroker)\nzaktualizowano @iobroker /testing do 6.3.4\nzaktualizowano @iobroker /adapter-core do wersji 3.6.0\nzaktualizowane zależności\nuruchom testy adaptera tylko na Ubuntu i Windows (usunięto macOS z matrycy testowej GitHub Actions)\nustalić rok praw autorskich",
+        "uk": "створено відсутній батьківський канал `Settings.wb_ <x>`для кожного налаштованого wallbox (перевірка стану адміністратора IObroker)\nоновлено @iobroker /тестування до 6.3.4\nоновлено @iobroker /адаптер-ядро до 3.6.0\nоновлені залежності\nзапускати тести адаптера лише на Ubuntu та Windows (видалено macOS з тестової матриці дій GitHub)\nвиправити рік авторського права",
+        "zh-cn": "为<x>每个配置的墙盒创建了缺少的父频道 “settings.wb_”（IOBroker 管理员运行状况检查）\n将 @iobroker /testing 更新到 6.3.4\n将 @iobroker /adapter-core 更新到 3.6.0\n更新的依赖关系\n仅在 Ubuntu 和 Windows 上运行适配器测试（从 GitHub Actions 测试矩阵中移除 macOS）\n修复版权年份"
+      },
       "0.16.2": {
         "en": "updated iobroker/testing\nfixed repochecker warnings\nswitch to iobroker testing 6.x\nfixed vulnerability\nupdated dependencies",
         "de": "Iobroker/Testing aktualisiert\nRepocheckerwarnungen behoben\nzu iobroker test 6.x wechseln\nSchwachstelle behoben\nNeue Abhängigkeiten",
@@ -80,19 +93,6 @@
         "pl": "min admin 7.6.20 zgodnie z zaleceniami (# 762)\nprzełączanie na kod ES2023\naktualizacji zależności",
         "uk": "min admin 7.6.20 як рекомендується (#762)\nперемкніть код ES2023\nоновлення залежності",
         "zh-cn": "建议(第762号)\n切换到 ES2023 代码\n更新依赖关系"
-      },
-      "0.14.6": {
-        "en": "update dependencies",
-        "de": "aktualisierung der abhängigkeiten",
-        "ru": "обновление зависимостей",
-        "pt": "atualizar dependências",
-        "nl": "afhankelijkheden bijwerken",
-        "fr": "mettre à jour les dépendances",
-        "it": "aggiornamento dipendenze",
-        "es": "dependencias de actualización",
-        "pl": "aktualizacji zależności",
-        "uk": "оновлення залежності",
-        "zh-cn": "更新依赖关系"
       }
     },
     "titleLang": {
